@@ -1,1 +1,2 @@
 Tekst początkowy
+ Dodaje nową część pliku aby wywołać koflikt
